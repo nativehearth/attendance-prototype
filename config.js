@@ -1,3 +1,3 @@
 window.APP_CONFIG = {
-  API_URL: 'https://script.googleusercontent.com/macros/echo?user_content_key=AUkAhnQx6tofexM9Q_PS7_lRcBlasbuMRYKEp2mpLw19eBXB4E3wf9_FRv73ZmofOyIa7ZWO0Qn4VWybQ3pxz7YUh08i5-Wtz1cUlnw0EftSSOTVAwOKKPy9OPFSmrTtOXonUUpTRbCqhWkzguWnQu_43pfbAvFxin6WCO_2VijmQo26qfQgF4UZewWr4fZY-7YpDBC-KsC4pJSjJwfMPCu-7Z5OtEG8N3aFGuxSMbItQnelKhJD3KPdE492RuFeeuDdnHEAOMp86_TkRAUV8-IUxEgf1DV93A&lib=MZrc2WcyO8n1sEk5OKmVKg88HK_GhSrpE'
+  API_URL: 'https://script.google.com/macros/s/AKfycbz_SfRIWEGO18zPTmcKPaMtpPrv49NOvdOghpt3vh869DcDy90-0-zenbgmzv9ysZw-NQ/exec'
 };
